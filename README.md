@@ -1,27 +1,214 @@
-# 💫 About Me:
-🛠 Currently working on:<br>Exploring AI agents and learning how to make LLMs and GPTs more useful (and less unpredictable 🤖).<br><br>👥 Looking to collaborate on:<br>AI projects, deep learning, and anything that pushes the boundaries of what's possible with tech.<br><br>🤝 Looking for help with:<br>Understanding LLMs better and figuring out how to improve my AI workflows.<br><br>🌱 Currently learning:<br>Transformers, multimodal deep learning, recursion, and advanced DSA in Python.<br><br>💬 Ask me about:<br>AI, deep learning, TensorFlow, coding, or how I manage to fit gym, basketball, and projects into my day.<br><br>⚡ Fun fact:<br>I love going to the gym, cooking, and playing basketball. Balancing tech and fitness keeps things interesting!
+# 👋 Hi, I'm Ritika Banerjee
 
+### Backend Engineer | AI/ML Engineer | Python
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_ritikaahhhh_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ritikabanerjee444@gmail.com) 
+I build **production-oriented backend systems and AI-powered applications** using Python.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ritika-banerjee&theme=radical&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ritika-banerjee&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ritika-banerjee&theme=radical&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+My current focus is on **FastAPI, PostgreSQL, Docker, asynchronous processing, LLM applications, and AI agents**.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ritika-banerjee&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ritika-banerjee&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I started my career in Computer Vision and Deep Learning and am now combining that experience with backend engineering to build reliable AI systems.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ritika-banerjee&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ What I Work With
+
+**Backend**
+
+* Python
+* FastAPI
+* REST APIs
+* PostgreSQL
+* SQL
+* Async processing
+
+**AI / LLM**
+
+* LLM applications
+* AI agents
+* RAG
+* Vector search
+* Embeddings
+* Computer Vision
+* Deep Learning
+
+**Infrastructure**
+
+* Docker
+* Git
+* GitHub
+* Google Cloud
+* CUDA
+
+---
+
+## 🚀 Currently Building
+
+I'm currently focused on building systems at the intersection of **backend engineering and AI**.
+
+### 🤖 AI-powered backend systems
+
+Designing applications that combine:
+
+```text
+                AI / LLM
+                    ↓
+            Agents & Workflows
+                    ↓
+          FastAPI Backend
+                    ↓
+        PostgreSQL / Vector DB
+                    ↓
+       Async Processing / Workers
+                    ↓
+              Docker
+                    ↓
+         Production Deployment
+```
+
+---
+
+## 🧠 Background
+
+Before moving deeper into backend engineering, I worked extensively with **Computer Vision and Deep Learning**.
+
+I've worked on:
+
+* Medical image classification
+* Object detection
+* Image processing
+* Video classification
+* Model deployment
+* Computer Vision APIs
+* AI-powered automation
+
+This background gives me a strong understanding of both **ML systems and the backend infrastructure required to turn them into usable products**.
+
+---
+
+## 🔨 Technologies
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
+
+### Backend
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge\&logo=postgresql\&logoColor=white)
+
+### AI / ML
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=PyTorch\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=TensorFlow\&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=Keras\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
+
+### Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge\&logo=google-cloud\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge\&logo=nvidia\&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🏭 AI-Powered Inventory Management System
+
+An AI-powered system combining computer vision with a production backend.
+
+**Stack:**
+`FastAPI` `PostgreSQL` `pgvector` `MinIO` `TaskIQ` `Docker` `SAM` `TripoSR`
+
+Key components include:
+
+* REST APIs with FastAPI
+* PostgreSQL database architecture
+* Vector similarity search with pgvector
+* Asynchronous processing with TaskIQ
+* Image storage using MinIO
+* AI-based object segmentation
+* Automated 3D model generation
+* Raspberry Pi image capture pipeline
+
+---
+
+### 🩻 Medical Imaging AI
+
+Deep learning systems for medical image analysis, including:
+
+* Chest X-ray classification
+* Tuberculosis detection
+* Pneumonia detection
+* Diabetic retinopathy analysis
+* Blood vessel extraction from retinal images
+
+**Stack:**
+`Python` `TensorFlow` `PyTorch` `OpenCV` `Keras`
+
+---
+
+## 📚 Currently Learning
+
+```text
+Backend Engineering
+├── FastAPI
+├── PostgreSQL
+├── Async Python
+├── APIs
+├── System Design
+└── Distributed Systems
+
+AI Engineering
+├── LLM Applications
+├── RAG
+├── Embeddings
+├── Vector Search
+├── AI Agents
+└── Tool Calling
+```
+
+---
+
+## 🎯 What I'm Interested In
+
+I'm particularly interested in opportunities involving:
+
+**Backend Engineering • AI Engineering • LLM Applications • AI Agents • Intelligent Automation**
+
+I enjoy working on problems where **software engineering and AI come together to build useful products**.
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=ritika-banerjee\&theme=radical\&hide_border=false\&include_all_commits=false\&count_private=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=ritika-banerjee\&theme=radical\&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ritika-banerjee\&theme=radical\&hide_border=false\&include_all_commits=false\&count_private=true\&layout=compact)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=ritika-banerjee\&theme=radical\&no-frame=false\&no-bg=false\&margin-w=4)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:ritikabanerjee444@gmail.com)
+
+---
+
+![](https://visitcount.itsvg.in/api?id=ritika-banerjee\&icon=0\&color=0)
+
+<!-- Proudly created with GPRM -->
