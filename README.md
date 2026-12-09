@@ -2,61 +2,73 @@
 
 **Backend Engineer · AI/ML Engineer**
 
-I build backend systems and AI-powered applications with **Python**.
+I build production backend systems for AI-powered applications with **Python**, from data ingestion to deployed inference.
 
-My current focus is on **FastAPI, PostgreSQL, Docker, asynchronous systems, and LLM-based applications**. I have a background in Computer Vision and Deep Learning and enjoy building AI systems that are reliable, practical, and production-oriented.
+Currently a Backend Engineer at **Meridian Data Labs**, working on machine learning and computer vision systems.
 
 ## Technical Skills
 
-**Languages:** Python, C++
+**Languages:** Python, SQL, C, C++
 
-**Backend:** FastAPI, REST APIs, PostgreSQL, SQL
+**Backend:** FastAPI, REST APIs, WebSockets, TaskIQ, PostgreSQL
 
-**AI / ML:** LLMs, AI Agents, RAG, Vector Search, Computer Vision, Deep Learning, PyTorch, TensorFlow, OpenCV
+**AI / ML:** LLMs, AI Agents, RAG, LangChain, LangGraph, CrewAI, PyTorch, TensorFlow, Hugging Face
 
-**Infrastructure:** Docker, Google Cloud, Git, GitHub, CUDA
+**Computer Vision:** OpenCV, Open3D, YOLOv8, ONNX, Object Detection, Segmentation
 
-## Selected Projects
+**Vector Stores:** pgvector, Pinecone, ChromaDB
+
+**Infrastructure:** Docker, Linux, MinIO, Azure Pipelines, Google Cloud, Git, CUDA
+
+## Selected Work
 
 ### AI-Powered Inventory Management System
+*Built at Meridian Data Labs*
 
-Production-oriented system combining computer vision, backend services, and AI.
+* Architected the backend for image ingestion, storage and visual retrieval from Raspberry Pi capture devices
+* Moved image processing and embedding generation into an asynchronous TaskIQ pipeline
+* Integrated SAM segmentation, pgvector similarity search and TripoSR 3D model generation
 
-* Built backend APIs with FastAPI and PostgreSQL
-* Implemented vector similarity search with pgvector
-* Added asynchronous processing with TaskIQ
-* Used MinIO for image storage
-* Integrated computer vision segmentation and 3D model generation
-* Built an image capture pipeline using Raspberry Pi
+**Tech:** `Python` `FastAPI` `PostgreSQL` `pgvector` `MinIO` `TaskIQ`
 
-**Tech:** `Python` `FastAPI` `PostgreSQL` `pgvector` `MinIO` `TaskIQ` `Docker`
+### Industrial Inspection Platform
+*Built at Meridian Data Labs*
+
+* Own the backend end to end, from design to deployment
+* Built WebSocket communication to synchronise camera state between hardware devices
+* Optimise object detection pipelines for manufacturing environments
+
+**Tech:** `Python` `FastAPI` `Docker` `PostgreSQL` `WebSockets` `OpenCV`
+
+### Real-Time Anomaly Detection Agent
+
+* Built anomaly detection with an LSTM Autoencoder and LangGraph, with 95%+ detection accuracy
+* Added automated feature attribution for root-cause analysis
+* Delivered Telegram alerts with under 2 seconds end-to-end latency
+
+**Tech:** `LSTM Autoencoder` `LangGraph` `FastAPI` `Streamlit`
 
 ### Medical Imaging AI
-
-Deep learning applications for medical image analysis.
 
 * Tuberculosis and pneumonia detection from chest X-rays
 * Diabetic retinopathy analysis
 * Retinal blood vessel extraction using OpenCV
-* Model development and deployment using TensorFlow and PyTorch
 
 **Tech:** `Python` `TensorFlow` `PyTorch` `OpenCV`
 
 ## Current Focus
 
 * Backend architecture and system design
-* Production-grade FastAPI applications
-* PostgreSQL and data-intensive systems
-* LLM applications and AI agents
-* RAG and vector search
+* Production-grade FastAPI and PostgreSQL applications
+* LLM applications, AI agents and RAG
 * Reliable AI workflows
 
 ## GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=ritika-banerjee\&show_icons=true\&hide_border=true\&count_private=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ritika-banerjee&show_icons=true&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ritika-banerjee\&layout=compact\&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ritika-banerjee&layout=compact&hide_border=true)
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/) · [Email](mailto:ritikabanerjee444@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ritika-banerjee/) · [Email](mailto:ritikabanerjee444@gmail.com)
